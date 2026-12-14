@@ -7,6 +7,8 @@ A minimal Nuxt → n8n → OpenAI proof of concept. One form, one server endpoin
 - [Architecture, data flow, design decisions, and extension guide](docs/ARCHITECTURE.md)
 - [Secure team hosting proposal](docs/HOSTING.md)
 - [Environment variables](docs/ENVIRONMENT.md)
+- [Contributing guide](CONTRIBUTING.md) - how to propose and submit changes
+- [Security policy](SECURITY.md) - how to report a vulnerability
 - [Importable n8n workflow](n8n/agent-team.json)
 - [Environment template](.env.example)
 
